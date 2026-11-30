@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-11-29T01:59:18.339548+00:00",
+  "updated_at": "2026-11-30T02:38:27.741043+00:00",
   "entries": [
     {
-      "id": "1month_20261028_20261127_1deg",
+      "id": "1month_20261029_20261128_1deg",
       "group": "recent",
       "label": "最近1か月",
       "period": "1month",
-      "date_start": "20261028",
-      "date_end": "20261127",
+      "date_start": "20261029",
+      "date_end": "20261128",
       "grid_degrees": 1.0,
-      "map": "data/recent/bvalue_map_1month_20261028_20261127_1deg.png",
-      "fmd": "data/recent/overall_fmd_1month_20261028_20261127_1deg.png"
+      "map": "data/recent/bvalue_map_1month_20261029_20261128_1deg.png",
+      "fmd": "data/recent/overall_fmd_1month_20261029_20261128_1deg.png"
     },
     {
-      "id": "6months_20260528_20261127_1deg",
+      "id": "6months_20260529_20261128_1deg",
       "group": "recent",
       "label": "最近6か月",
       "period": "6months",
-      "date_start": "20260528",
-      "date_end": "20261127",
+      "date_start": "20260529",
+      "date_end": "20261128",
       "grid_degrees": 1.0,
-      "map": "data/recent/bvalue_map_6months_20260528_20261127_1deg.png",
-      "fmd": "data/recent/overall_fmd_6months_20260528_20261127_1deg.png"
+      "map": "data/recent/bvalue_map_6months_20260529_20261128_1deg.png",
+      "fmd": "data/recent/overall_fmd_6months_20260529_20261128_1deg.png"
     },
     {
-      "id": "1year_20251128_20261127_1deg",
+      "id": "1year_20251129_20261128_1deg",
       "group": "recent",
       "label": "最近1年",
       "period": "1year",
-      "date_start": "20251128",
-      "date_end": "20261127",
+      "date_start": "20251129",
+      "date_end": "20261128",
       "grid_degrees": 1.0,
-      "map": "data/recent/bvalue_map_1year_20251128_20261127_1deg.png",
-      "fmd": "data/recent/overall_fmd_1year_20251128_20261127_1deg.png"
+      "map": "data/recent/bvalue_map_1year_20251129_20261128_1deg.png",
+      "fmd": "data/recent/overall_fmd_1year_20251129_20261128_1deg.png"
     },
     {
-      "id": "5years_20211128_20261127_0p5deg",
+      "id": "5years_20211129_20261128_0p5deg",
       "group": "recent",
       "label": "最近5年",
       "period": "5years",
-      "date_start": "20211128",
-      "date_end": "20261127",
+      "date_start": "20211129",
+      "date_end": "20261128",
       "grid_degrees": 0.5,
-      "map": "data/recent/bvalue_map_5years_20211128_20261127_0p5deg.png",
-      "fmd": "data/recent/overall_fmd_5years_20211128_20261127_0p5deg.png"
+      "map": "data/recent/bvalue_map_5years_20211129_20261128_0p5deg.png",
+      "fmd": "data/recent/overall_fmd_5years_20211129_20261128_0p5deg.png"
     },
     {
-      "id": "10years_20161128_20261127_0p5deg",
+      "id": "10years_20161129_20261128_0p5deg",
       "group": "recent",
       "label": "最近10年",
       "period": "10years",
-      "date_start": "20161128",
-      "date_end": "20261127",
+      "date_start": "20161129",
+      "date_end": "20261128",
       "grid_degrees": 0.5,
-      "map": "data/recent/bvalue_map_10years_20161128_20261127_0p5deg.png",
-      "fmd": "data/recent/overall_fmd_10years_20161128_20261127_0p5deg.png"
+      "map": "data/recent/bvalue_map_10years_20161129_20261128_0p5deg.png",
+      "fmd": "data/recent/overall_fmd_10years_20161129_20261128_0p5deg.png"
     },
     {
       "id": "all_0p5deg",
