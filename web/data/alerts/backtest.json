@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T09:22:36.419574+09:00",
+  "generated_at": "2026-12-20T08:53:19.203842+09:00",
   "period_start": "2024-01-01T00:00:00+09:00",
-  "period_end": "2026-12-17T23:48:36.500000+09:00",
+  "period_end": "2026-12-18T23:59:47.600000+09:00",
   "definitions": {
     "hit": "対象本震がアラーム地震に対応するいずれかのセル内で警報期間中に発生",
     "miss": "対象本震に対応する事前判定なし",
@@ -12,17 +12,17 @@
   },
   "counts": {
     "hits": 3,
-    "misses": 49,
-    "targets": 52,
+    "misses": 50,
+    "targets": 53,
     "successful_alarm_earthquakes": 4,
     "false_alarm_earthquakes": 31,
     "alarm_earthquakes": 35,
     "alarms_raw_cells": 84,
-    "small_aftershocks_removed": 34631,
+    "small_aftershocks_removed": 34647,
     "target_aftershocks_removed": 206
   },
   "rates": {
-    "alarm_rate": 0.057692307692307696,
+    "alarm_rate": 0.05660377358490566,
     "truth_rate": 0.11428571428571428
   },
   "hits": [
@@ -362,6 +362,19 @@
     }
   ],
   "misses": [
+    {
+      "target": {
+        "datetime_jst": "2026-12-18T21:54:51.400000+09:00",
+        "latitude": 43.688333,
+        "longitude": 146.978333,
+        "depth_km": 52.0,
+        "magnitude": 7.4,
+        "region": "北海道東方沖"
+      },
+      "profile_id": "national",
+      "profile_label": "その他の全国域",
+      "matching_alarms": []
+    },
     {
       "target": {
         "datetime_jst": "2026-12-16T10:00:46.300000+09:00",
