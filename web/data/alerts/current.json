@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T10:14:44.900025+09:00",
-  "as_of": "2026-12-25T10:14:37.440169+09:00",
-  "catalog_through": "2026-12-23T23:59:54.100000+09:00",
+  "generated_at": "2026-12-26T10:04:43.802997+09:00",
+  "as_of": "2026-12-26T10:04:33.281907+09:00",
+  "catalog_through": "2026-12-24T23:12:17.300000+09:00",
   "method": "Maeda (1996) nationwide + Hirose et al. (2021) regional parameters",
   "profiles": [
     {
@@ -112,7 +112,7 @@
     "distance": "log10(L_km) <= 0.5*Mpre - 1.8",
     "time": "log10(ta_days + 0.3) <= (0.17 + 0.85*(Mpre - 4.0))/1.3",
     "magnitude": "Ma < Mpre - 1.0",
-    "removed_recent_events": 152
+    "removed_recent_events": 148
   },
   "active_count": 0,
   "active_areas": []
